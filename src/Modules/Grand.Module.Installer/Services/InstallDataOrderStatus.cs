@@ -10,25 +10,25 @@ public partial class InstallationService
             new() {
                 IsSystem = true,
                 StatusId = 10,
-                Name = "Pending",
+                Name = "Függőben",
                 DisplayOrder = 0
             },
             new() {
                 IsSystem = true,
                 StatusId = 20,
-                Name = "Processing",
+                Name = "Feldolgozás alatt",
                 DisplayOrder = 1
             },
             new() {
                 IsSystem = true,
                 StatusId = 30,
-                Name = "Complete",
+                Name = "Teljesítve",
                 DisplayOrder = 2
             },
             new() {
                 IsSystem = true,
                 StatusId = 40,
-                Name = "Cancelled",
+                Name = "Törölve",
                 DisplayOrder = 3
             }
         };

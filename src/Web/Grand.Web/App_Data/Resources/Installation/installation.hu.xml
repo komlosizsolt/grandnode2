@@ -1,0 +1,167 @@
+﻿<Language Name="Magyar" IsDefault="true" IsRightToLeft="false">
+  <LocaleResource Name="AdminEmail">
+    <Value>Admin felhasználó e-mail címe</Value>
+  </LocaleResource>
+  <LocaleResource Name="AdminEmailRequired">
+    <Value>Adja meg az admin e-mail címét</Value>
+  </LocaleResource>
+  <LocaleResource Name="AdminPassword">
+    <Value>Admin felhasználó jelszava</Value>
+  </LocaleResource>
+  <LocaleResource Name="AdminPasswordRequired">
+    <Value>Adja meg az admin jelszót</Value>
+  </LocaleResource>
+  <LocaleResource Name="CompanyName">
+    <Value>Cégnév</Value>
+  </LocaleResource>
+  <LocaleResource Name="CompanyAddress">
+    <Value>Cég címe</Value>
+  </LocaleResource>
+  <LocaleResource Name="CompanyPhoneNumber">
+    <Value>Cég telefonszáma</Value>
+  </LocaleResource>
+  <LocaleResource Name="CompanyEmail">
+    <Value>Cég e-mail címe</Value>
+  </LocaleResource>
+  <LocaleResource Name="ConfigureDirectoryPermissions">
+    <Value>A '{0}' fiók nem rendelkezik módosítási engedéllyel a '{1}' mappához. Kérjük, konfigurálja ezeket az engedélyeket.</Value>
+  </LocaleResource>
+  <LocaleResource Name="ConfigureFilePermissions">
+    <Value>A '{0}' fiók nem rendelkezik módosítási engedéllyel a '{1}' fájlhoz. Kérjük, konfigurálja ezeket az engedélyeket.</Value>
+  </LocaleResource>
+  <LocaleResource Name="ConfirmPassword">
+    <Value>Jelszó megerősítése</Value>
+  </LocaleResource>
+  <LocaleResource Name="ConfirmPasswordRequired">
+    <Value>Adja meg a jelszó megerősítését</Value>
+  </LocaleResource>
+  <LocaleResource Name="ConnectionString">
+    <Value>Kapcsolódási karakterlánc</Value>
+  </LocaleResource>
+  <LocaleResource Name="ConnectionStringRequired">
+    <Value>MongoDB kapcsolódási karakterlánc szükséges</Value>
+  </LocaleResource>
+  <LocaleResource Name="ConnectionStringValues">
+    <Value>Adja meg a MongoDB kapcsolódási értékeket</Value>
+  </LocaleResource>
+  <LocaleResource Name="ConnectionStringWrongFormat">
+    <Value>Helytelen MongoDB kapcsolódási karakterlánc formátum</Value>
+  </LocaleResource>
+  <LocaleResource Name="CreateDatabaseIfDoesNotExist">
+    <Value>Adatbázis létrehozása, ha nem létezik</Value>
+  </LocaleResource>
+  <LocaleResource Name="CreateSampleData">
+    <Value>Minta adatok létrehozása</Value>
+  </LocaleResource>
+  <LocaleResource Name="CustomCollation">
+    <Value>Egyéni MongoDB szerver rendezés megadása</Value>
+  </LocaleResource>
+  <LocaleResource Name="DatabaseCreationError">
+    <Value>Hiba történt az adatbázis létrehozása során: {0}</Value>
+  </LocaleResource>
+  <LocaleResource Name="DatabaseInformation">
+    <Value>Adatbázis információk</Value>
+  </LocaleResource>
+  <LocaleResource Name="DatabaseName">
+    <Value>Adatbázis neve</Value>
+  </LocaleResource>
+  <LocaleResource Name="DatabaseNameRequired">
+    <Value>Adatbázis neve kötelező</Value>
+  </LocaleResource>
+  <LocaleResource Name="DatabaseNotExists">
+    <Value>Az adatbázis nem létezik vagy nincs jogosultsága a kapcsolódáshoz</Value>
+  </LocaleResource>
+  <LocaleResource Name="DataProvider">
+    <Value>Adatszolgáltató</Value>
+  </LocaleResource>
+  <LocaleResource Name="Documentation1">
+    <Value>Ha információra van szüksége a grandnode használatához, látogasson el</Value>
+  </LocaleResource>
+  <LocaleResource Name="Documentation2">
+    <Value>a grandnode.com dokumentáció részébe</Value>
+  </LocaleResource>
+  <LocaleResource Name="Example">
+    <Value>Példa</Value>
+  </LocaleResource>
+  <LocaleResource Name="Install">
+    <Value>Telepítés</Value>
+  </LocaleResource>
+  <LocaleResource Name="Installing">
+    <Value>Grandnode telepítése...</Value>
+  </LocaleResource>
+  <LocaleResource Name="PasswordsDoNotMatch">
+    <Value>A jelszavak nem egyeznek meg</Value>
+  </LocaleResource>
+  <LocaleResource Name="RawConnectionString">
+    <Value>Nyers kapcsolódási karakterlánc megadása (haladó)</Value>
+  </LocaleResource>
+  <LocaleResource Name="Recommended">
+    <Value>[Ajánlott]</Value>
+  </LocaleResource>
+  <LocaleResource Name="RestartInstallation">
+    <Value>Telepítés újraindítása</Value>
+  </LocaleResource>
+  <LocaleResource Name="RestartInstallationTooltip">
+    <Value>Kattintson a telepítési folyamat újraindításához (az összes cache-elt érték törlése)</Value>
+  </LocaleResource>
+  <LocaleResource Name="SetupFailed">
+    <Value>Telepítés sikertelen: {0}</Value>
+  </LocaleResource>
+  <LocaleResource Name="MongoDBAuthentication">
+    <Value>MongoDB szerver fiók használata</Value>
+  </LocaleResource>
+  <LocaleResource Name="MongoDBServerName">
+    <Value>MongoDB szerver neve</Value>
+  </LocaleResource>
+  <LocaleResource Name="MongoDBServerNameRequired">
+    <Value>MongoDB szerver neve kötelező</Value>
+  </LocaleResource>
+  <LocaleResource Name="MongoDBUsername">
+    <Value>MongoDB szerver felhasználónév</Value>
+  </LocaleResource>
+  <LocaleResource Name="MongoDBPassword">
+    <Value>MongoDB szerver jelszó</Value>
+  </LocaleResource>
+  <LocaleResource Name="MongoDBServerPassword">
+    <Value>MongoDB jelszó</Value>
+  </LocaleResource>
+  <LocaleResource Name="MongoDBServerPasswordRequired">
+    <Value>MongoDB jelszó kötelező</Value>
+  </LocaleResource>
+  <LocaleResource Name="MongoDBServerUsername">
+    <Value>MongoDB felhasználónév</Value>
+  </LocaleResource>
+  <LocaleResource Name="MongoDBServerUsernameRequired">
+    <Value>MongoDB felhasználónév kötelező</Value>
+  </LocaleResource>
+  <LocaleResource Name="MongoDBStandard">
+    <Value>MongoDB szerver adatbázis használata</Value>
+  </LocaleResource>
+  <LocaleResource Name="UseLiteDbEnable">
+	<Value>A LiteDB adatbázis telepítési folyamata megköveteli a UseLiteDb beállítás engedélyezését az Appsettings-ben</Value>
+  </LocaleResource>
+  <LocaleResource Name="UseLiteDbDisable">
+	<Value>A MongoDB adatbázis telepítési folyamata megköveteli a UseLiteDb beállítás letiltását az Appsettings-ben</Value>
+  </LocaleResource>
+  <LocaleResource Name="StoreInformation">
+    <Value>Üzlet információk</Value>
+  </LocaleResource>
+  <LocaleResource Name="Title">
+    <Value>grandnode telepítés</Value>
+  </LocaleResource>
+  <LocaleResource Name="Tooltip1">
+    <Value>A grandnode a vezér ASP.NET online áruház e-kereskedelmi megoldás. Ez a varázsló végigvezeti Önt a grandnode konfigurálásán</Value>
+  </LocaleResource>
+  <LocaleResource Name="Tooltip2">
+    <Value>A varázsló befejezéséhez ismernie kell néhány információt az adatbázis szerverről ("kapcsolódási karakterlánc"). Kérjük, lépjen kapcsolatba az internetszolgáltatójával, ha szükséges. Ha helyi gépre vagy szerverre telepít, lehet, hogy információra lesz szüksége a rendszergazdától.</Value>
+  </LocaleResource>
+  <LocaleResource Name="WindowsAuthentication">
+    <Value>Integrált Windows hitelesítés használata</Value>
+  </LocaleResource>
+  <LocaleResource Name="Installed">
+    <Value>Az alkalmazás sikeresen telepítve lett. Kérjük, indítsa újra az alkalmazást. Ajánljuk, hogy tiltsa le a "Grand.Module.Installer" funkciójelzőt az appsettings-ben false értékre állítva.</Value>
+  </LocaleResource>
+  <LocaleResource Name="AlreadyInstalled">
+    <Value>Ez az adatbázis már létezik és GrandNode van telepítve rá. Válasszon másik adatbázist.</Value>
+  </LocaleResource>
+</Language>

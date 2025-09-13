@@ -8,12 +8,12 @@ public partial class InstallationService
     {
         var productLayouts = new List<ProductLayout> {
             new() {
-                Name = "Simple product",
+                Name = "Egyszerű termék",
                 ViewPath = "ProductLayout.Simple",
                 DisplayOrder = 10
             },
             new() {
-                Name = "Grouped product (with variants)",
+                Name = "Csoportosított termék (változatokkal)",
                 ViewPath = "ProductLayout.Grouped",
                 DisplayOrder = 100
             }

@@ -11,9 +11,19 @@ public partial class InstallationService
             LanguageCulture = "en-US",
             UniqueSeoCode = "en",
             FlagImageFileName = "us.png",
+            Published = false,
+            DisplayOrder = 2
+        };
+
+        var languagehu = new Language {
+            Name = "Magyar",
+            LanguageCulture = "hu-HU",
+            UniqueSeoCode = "hu",
+            FlagImageFileName = "hu.png",
             Published = true,
             DisplayOrder = 1
         };
         await _languageRepository.InsertAsync(language);
+        await _languageRepository.InsertAsync(languagehu);
     }
 }

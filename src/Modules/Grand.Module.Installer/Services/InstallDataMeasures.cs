@@ -8,22 +8,34 @@ public partial class InstallationService
     {
         var measureDimensions = new List<MeasureDimension> {
             new() {
-                Name = "centimetre(s)",
-                SystemKeyword = "centimetres",
-                Ratio = 1,
+                Name = "milliméter",
+                SystemKeyword = "millimeter",
+                Ratio = 0.1,
                 DisplayOrder = 1
             },
             new() {
-                Name = "inch(es)",
-                SystemKeyword = "inches",
-                Ratio = 0.393701,
+                Name = "centiméter",
+                SystemKeyword = "centimeter",
+                Ratio = 1,
                 DisplayOrder = 2
             },
             new() {
-                Name = "feet",
+                Name = "méter",
+                SystemKeyword = "meter",
+                Ratio = 100,
+                DisplayOrder = 3
+            },
+            new() {
+                Name = "hüvelyk",
+                SystemKeyword = "inch",
+                Ratio = 0.393701,
+                DisplayOrder = 4
+            },
+            new() {
+                Name = "láb",
                 SystemKeyword = "feet",
                 Ratio = 0.0328084,
-                DisplayOrder = 3
+                DisplayOrder = 5
             }
         };
 
@@ -31,28 +43,34 @@ public partial class InstallationService
 
         var measureWeights = new List<MeasureWeight> {
             new() {
-                Name = "ounce(s)",
-                SystemKeyword = "ounce",
-                Ratio = 16,
+                Name = "gramm",
+                SystemKeyword = "gramm",
+                Ratio = 0.001,
                 DisplayOrder = 1
             },
             new() {
-                Name = "lb(s)",
-                SystemKeyword = "lb",
-                Ratio = 1,
+                Name = "dekagramm",
+                SystemKeyword = "dekagramm",
+                Ratio = 0.01,
                 DisplayOrder = 2
             },
             new() {
-                Name = "kg(s)",
-                SystemKeyword = "kg",
-                Ratio = 0.45359237,
+                Name = "kilogramm",
+                SystemKeyword = "kilogramm",
+                Ratio = 1,
                 DisplayOrder = 3
             },
             new() {
-                Name = "gram(s)",
-                SystemKeyword = "grams",
-                Ratio = 453.59237,
+                Name = "mázsa",
+                SystemKeyword = "mazsa",
+                Ratio = 100,
                 DisplayOrder = 4
+            },
+            new() {
+                Name = "tonna",
+                SystemKeyword = "tonna",
+                Ratio = 1000,
+                DisplayOrder = 5
             }
         };
 
@@ -60,15 +78,15 @@ public partial class InstallationService
 
         var measureUnits = new List<MeasureUnit> {
             new() {
-                Name = "pcs.",
+                Name = "darab",
                 DisplayOrder = 1
             },
             new() {
-                Name = "pair",
+                Name = "pár",
                 DisplayOrder = 2
             },
             new() {
-                Name = "set",
+                Name = "szett",
                 DisplayOrder = 3
             }
         };

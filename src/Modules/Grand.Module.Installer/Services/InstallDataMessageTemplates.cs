@@ -159,311 +159,311 @@ public partial class InstallationService
         var messageTemplates = new List<MessageTemplate> {
             new() {
                 Name = "AuctionEnded.CustomerNotificationWin",
-                Subject = "{{Store.Name}}. Auction ended.",
+                Subject = "{{Store.Name}}. Aukció véget ért.",
                 Body =
-                    "<p>Hello, {{Customer.FullName}}!</p><p></p><p>At {{Auctions.EndTime}} you have won <a href=\"{{Store.URL}}{{Auctions.ProductSeName}}\">{{Auctions.ProductName}}</a> for {{Auctions.Price}}. Visit  <a href=\"{{Store.URL}}/cart\">cart</a> to finish checkout process. </p>",
+                    "<p>Szia, {{Customer.FullName}}!</p><p></p><p>{{Auctions.EndTime}} időpontban megnyerted a <a href=\"{{Store.URL}}{{Auctions.ProductSeName}}\">{{Auctions.ProductName}}</a> terméket {{Auctions.Price}} áron. Látogass el a <a href=\"{{Store.URL}}/cart\">kosár</a> oldalra a vásárlás befejezéséhez. </p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "AuctionEnded.CustomerNotificationLost",
-                Subject = "{{Store.Name}}. Auction ended.",
+                Subject = "{{Store.Name}}. Aukció véget ért.",
                 Body =
-                    "<p>Hello, {{Customer.FullName}}!</p><p></p><p>Unfortunately you did not win the bid {{Auctions.ProductName}}</p> <p>End price:  {{Auctions.Price}} </p> <p>End date auction {{Auctions.EndTime}} </p>",
+                    "<p>Szia, {{Customer.FullName}}!</p><p></p><p>Sajnos nem nyerted meg a licitet: {{Auctions.ProductName}}</p> <p>Záró ár:  {{Auctions.Price}} </p> <p>Az aukció zárásának időpontja: {{Auctions.EndTime}} </p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "AuctionEnded.CustomerNotificationBin",
-                Subject = "{{Store.Name}}. Auction ended.",
+                Subject = "{{Store.Name}}. Aukció véget ért.",
                 Body =
-                    "<p>Hello, {{Customer.FullName}}!</p><p></p><p>Unfortunately you did not win the bid {{Product.Name}}</p> <p>Product was bought by option Buy it now for price: {{Product.Price}} </p>",
+                    "<p>Szia, {{Customer.FullName}}!</p><p></p><p>Sajnos nem nyerted meg a licitet: {{Product.Name}}</p> <p>A terméket a 'Vedd meg most' opcióval vásárolták meg, ár: {{Product.Price}} </p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "AuctionEnded.StoreOwnerNotification",
-                Subject = "{{Store.Name}}. Auction ended.",
+                Subject = "{{Store.Name}}. Aukció véget ért.",
                 Body =
-                    "<p>At {{Auctions.EndTime}} {{Customer.FullName}} have won <a href=\"{{Store.URL}}{{Auctions.ProductSeName}}\">{{Auctions.ProductName}}</a> for {{Auctions.Price}}.</p>",
+                    "<p>{{Auctions.EndTime}} időpontban {{Customer.FullName}} megnyerte a <a href=\"{{Store.URL}}{{Auctions.ProductSeName}}\">{{Auctions.ProductName}}</a> terméket {{Auctions.Price}} áron.</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "AuctionExpired.StoreOwnerNotification",
-                Subject = "Your auction to product {{Product.Name}}  has expired.",
-                Body = "Hello, <br> Your auction to product {{Product.Name}} has expired without bid.",
+                Subject = "Az aukció a(z) {{Product.Name}} termékre lejárt.",
+                Body = "Szia! <br> Az aukció a(z) {{Product.Name}} termékre licit nélkül lejárt.",
                 IsActive = false,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "BidUp.CustomerNotification",
-                Subject = "{{Store.Name}}. Your offer has been outbid.",
+                Subject = "{{Store.Name}}. Az ajánlatodat túllicitálták.",
                 Body =
-                    "<p>Hi {{Customer.FullName}}!</p><p>Your offer for product <a href=\"{{Store.URL}}{{Auctions.ProductSeName}}\">{{Auctions.ProductName}}</a> has been outbid. Your price was {{Auctions.Price}}.<br />\r\nRaise a price by raising one's offer. Auction will be ended on {{Auctions.EndTime}}</p>",
+                    "<p>Szia {{Customer.FullName}}!</p><p>A(z) <a href=\"{{Store.URL}}{{Auctions.ProductSeName}}\">{{Auctions.ProductName}}</a> termékre tett ajánlatodat túllicitálták. Az ajánlatod: {{Auctions.Price}}.<br />\r\nEmeld meg az ajánlatodat! Az aukció vége: {{Auctions.EndTime}}</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "Blog.BlogComment",
-                Subject = "{{Store.Name}}. New blog comment.",
+                Subject = "{{Store.Name}}. Új blog komment.",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nA new blog comment has been created for blog post \"{{BlogComment.BlogPostTitle}}\".</p>",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nA(z) \"{{BlogComment.BlogPostTitle}}\" blogbejegyzéshez új komment érkezett.</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "Knowledgebase.ArticleComment",
-                Subject = "{{Store.Name}}. New article comment.",
+                Subject = "{{Store.Name}}. Új cikk komment.",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nA new article comment has been created for article \"{{Knowledgebase.ArticleCommentTitle}}\".</p>",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nA(z) \"{{Knowledgebase.ArticleCommentTitle}}\" cikkhez új komment érkezett.</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "Customer.OutOfStock",
-                Subject = "{{Store.Name}}. Back in stock notification",
+                Subject = "{{Store.Name}}. Termék újra raktáron",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nHello {{Customer.FullName}}, <br />\r\nProduct <a target=\"_blank\" href=\"{{OutOfStockSubscription.ProductUrl}}\">{{OutOfStockSubscription.ProductName}}</a> is in stock.</p>",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nKedves {{Customer.FullName}}, <br />\r\nA(z) <a target=\"_blank\" href=\"{{OutOfStockSubscription.ProductUrl}}\">{{OutOfStockSubscription.ProductName}}</a> termék újra raktáron van.</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "CustomerDelete.StoreOwnerNotification",
-                Subject = "{{Store.Name}}. Customer has been deleted.",
+                Subject = "{{Store.Name}}. Ügyfél törölve.",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> ,<br />\r\n{{Customer.FullName}} ({{Customer.Email}}) has just deleted from your database. </p>",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> ,<br />\r\n{{Customer.FullName}} ({{Customer.Email}}) éppen most törölve lett az adatbázisból. </p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "Customer.EmailTokenValidationMessage",
-                Subject = "{{Store.Name}} - Email Verification Code",
+                Subject = "{{Store.Name}} - Email ellenőrző kód",
                 Body =
-                    "Hello {{Customer.FullName}}, <br /><br />\r\n Enter this 6 digit code on the sign in page to confirm your identity:<br /><br /> \r\n <b>{{Customer.Token}}</b><br /><br />\r\n Yours securely, <br /> \r\n Team",
+                    "Helló {{Customer.FullName}}, <br /><br />\r\n Írd be ezt a 6 számjegyből álló kódot a bejelentkezési oldalon, hogy megerősítsd az adataidat:<br /><br /> \r\n <b>{{Customer.Token}}</b><br /><br />\r\n Üdvözlettel, <br /> \r\n Csapat",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "Customer.EmailValidationMessage",
-                Subject = "{{Store.Name}}. Email validation",
+                Subject = "{{Store.Name}}. Email ellenőrzés",
                 Body =
-                    "<a href=\"{{Store.URL}}\">{{Store.Name}}</a>  <br />\r\n  <br />\r\n  To activate your account <a href=\"{{Customer.AccountActivationURL}}\">click here</a>.     <br />\r\n  <br />\r\n  {{Store.Name}}",
+                    "<a href=\"{{Store.URL}}\">{{Store.Name}}</a>  <br />\r\n  <br />\r\n  Az fiókod aktiválásához <a href=\"{{Customer.AccountActivationURL}}\">kattints ide</a>.     <br />\r\n  <br />\r\n  {{Store.Name}}",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "Customer.NewPM",
-                Subject = "{{Store.Name}}. You have received a new private message",
+                Subject = "{{Store.Name}}. Új privát üzenet érkezett",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nYou have received a new private message.</p>",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nÚj privát üzeneted érkezett.</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "Customer.PasswordRecovery",
-                Subject = "{{Store.Name}}. Password recovery",
+                Subject = "{{Store.Name}}. Jelszó helyreállítás",
                 Body =
-                    "<a href=\"{{Store.URL}}\">{{Store.Name}}</a>  <br />\r\n  <br />\r\n  To change your password <a href=\"{{Customer.PasswordRecoveryURL}}\">click here</a>.     <br />\r\n  <br />\r\n  {{Store.Name}}",
+                    "<a href=\"{{Store.URL}}\">{{Store.Name}}</a>  <br />\r\n  <br />\r\n  A jelszavad megváltoztatásához <a href=\"{{Customer.PasswordRecoveryURL}}\">kattints ide</a>.     <br />\r\n  <br />\r\n  {{Store.Name}}",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "Customer.WelcomeMessage",
-                Subject = "Welcome to {{Store.Name}}",
+                Subject = "Üdvözlünk a(z) {{Store.Name}} oldalán",
                 Body =
-                    "We welcome you to <a href=\"{{Store.URL}}\"> {{Store.Name}}</a>.<br />\r\n<br />\r\nYou can now take part in the various services we have to offer you. Some of these services include:<br />\r\n<br />\r\nPermanent Cart - Any products added to your online cart remain there until you remove them, or check them out.<br />\r\nAddress Book - We can now deliver your products to another address other than yours! This is perfect to send birthday gifts direct to the birthday-person themselves.<br />\r\nOrder History - View your history of purchases that you have made with us.<br />\r\nProducts Reviews - Share your opinions on products with our other customers.<br />\r\n<br />\r\nFor help with any of our online services, please email the store-owner: <a href=\"mailto:{{Store.Email}}\">{{Store.Email}}</a>.<br />\r\n<br />\r\nNote: This email address was provided on our registration page. If you own the email and did not register on our site, please send an email to <a href=\"mailto:{{Store.Email}}\">{{Store.Email}}</a>.",
+                    "Üdvözlünk a(z) <a href=\"{{Store.URL}}\"> {{Store.Name}}</a> oldalán.<br />\r\n<br />\r\nMostantól részt vehetsz a különböző szolgáltatásokban, amelyeket kínálunk számodra. Ezek közül néhány:<br />\r\n<br />\r\nÁllandó kosár - Bármely termék, amelyet az online kosaradba teszel, ott marad, amíg el nem távolítod, vagy ki nem fizeted.<br />\r\nCímjegyzék - Mostantól a termékeid más címre is kérheted! Tökéletes születésnapi ajándékok közvetlenül az ünnepeltnek való kiszállításra.<br />\r\nRendelési előzmények - Nézd meg a múltbeli vásárlásaid történetét.<br />\r\nTermékértékelések - Oszd meg véleményed más vásárlókkal.<br />\r\n<br />\r\nBármilyen online szolgáltatásunkkal kapcsolatos segítségért kérlek írj az üzlet tulajdonosának: <a href=\"mailto:{{Store.Email}}\">{{Store.Email}}</a>.<br />\r\n<br />\r\nMegjegyzés: Ez az email cím a regisztrációs oldalon lett megadva. Ha te vagy az email cím tulajdonosa, és nem regisztráltál az oldalunkon, kérlek küldj egy emailt a <a href=\"mailto:{{Store.Email}}\">{{Store.Email}}</a> címre.",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "GiftVoucher.Notification",
-                Subject = "{{GiftVoucher.SenderName}} has sent you a gift voucher for {{Store.Name}}",
+                Subject = "{{GiftVoucher.SenderName}} ajándékutalványt küldött a(z) {{Store.Name}} számára",
                 Body =
-                    "<p>You have received a gift voucher for {{Store.Name}}</p><p>Dear {{GiftVoucher.RecipientName}}, <br />\r\n<br />\r\n{{GiftVoucher.SenderName}} ({{GiftVoucher.SenderEmail}}) has sent you a {{GiftVoucher.Amount}} gift cart for <a href=\"{{Store.URL}}\"> {{Store.Name}}</a></p><p>You gift voucher code is {{GiftVoucher.CouponCode}}</p><p>{{GiftVoucher.Message}}</p>",
+                    "<p>Ajándékutalványt kaptál a(z) {{Store.Name}}-tól</p><p>Kedves {{GiftVoucher.RecipientName}}, <br />\r\n<br />\r\n{{GiftVoucher.SenderName}} ({{GiftVoucher.SenderEmail}}) ajándékba küldött egy {{GiftVoucher.Amount}} értékű ajándékutalványt a <a href=\"{{Store.URL}}\"> {{Store.Name}}</a> számára</p><p>Az ajándékutalványod kódja: {{GiftVoucher.CouponCode}}</p><p>Üzenet: {{GiftVoucher.Message}}</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "NewCustomer.Notification",
-                Subject = "{{Store.Name}}. New customer registration",
+                Subject = "{{Store.Name}}. Új vásárlói regisztráció",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nA new customer registered with your store. Below are the customer's details:<br />\r\nFull name: {{Customer.FullName}}<br />\r\nEmail: {{Customer.Email}}</p>",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nÚj vásárló regisztrált az üzletedben. Az alábbiakban találhatók a vásárló adatai:<br />\r\nTeljes név: {{Customer.FullName}}<br />\r\nEmail: {{Customer.Email}}</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "NewMerchandiseReturn.CustomerNotification",
-                Subject = "{{Store.Name}}. New merchandise return.",
+                Subject = "{{Store.Name}}. Új árúvisszaviteli kérés érkezett.",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nHello {{Customer.FullName}}!<br />\r\n You have just submitted a new merchandise return. Details are below:<br />\r\nRequest ID: {{MerchandiseReturn.ReturnNumber}}<br />\r\nCustomer comments: {{MerchandiseReturn.CustomerComment}}<br />\r\n<br />\r\nPickup date: {{MerchandiseReturn.PickupDate}}<br />\r\n<br />\r\nPickup address:<br />\r\n{{MerchandiseReturn.PickupAddressFirstName}} {{MerchandiseReturn.PickupAddressLastName}}<br />\r\n{{MerchandiseReturn.PickupAddressAddress1}}<br />\r\n{{MerchandiseReturn.PickupAddressCity}} {{MerchandiseReturn.PickupAddressZipPostalCode}}<br />\r\n{{MerchandiseReturn.PickupAddressStateProvince}} {{MerchandiseReturn.PickupAddressCountry}}<br />\r\n</p>",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nHelló {{Customer.FullName}}!<br />\r\n Éppen most egy új árúvisszaviteli kérelmet nyújtottál be. Az alábbiakban találhatók a részletek:<br />\r\nKérés ID: {{MerchandiseReturn.ReturnNumber}}<br />\r\nVásárlói megjegyzések: {{MerchandiseReturn.CustomerComment}}<br />\r\n<br />\r\nFeltüntetett cím:<br />\r\n{{MerchandiseReturn.PickupAddressFirstName}} {{MerchandiseReturn.PickupAddressLastName}}<br />\r\n{{MerchandiseReturn.PickupAddressAddress1}}<br />\r\n{{MerchandiseReturn.PickupAddressCity}} {{MerchandiseReturn.PickupAddressZipPostalCode}}<br />\r\n{{MerchandiseReturn.PickupAddressStateProvince}} {{MerchandiseReturn.PickupAddressCountry}}<br />\r\n</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "NewMerchandiseReturn.StoreOwnerNotification",
-                Subject = "{{Store.Name}}. New merchandise return.",
+                Subject = "{{Store.Name}}. Új árúvisszaviteli kérés érkezett.",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\n{{Customer.FullName}} has just submitted a new merchandise return. Details are below:<br />\r\nRequest ID: {{MerchandiseReturn.ReturnNumber}}<br />\r\nCustomer comments: {{MerchandiseReturn.CustomerComment}}<br />\r\n<br />\r\nPickup date: {{MerchandiseReturn.PickupDate}}<br />\r\n<br />\r\nPickup address:<br />\r\n{{MerchandiseReturn.PickupAddressFirstName}} {{MerchandiseReturn.PickupAddressLastName}}<br />\r\n{{MerchandiseReturn.PickupAddressAddress1}}<br />\r\n{{MerchandiseReturn.PickupAddressCity}} {{MerchandiseReturn.PickupAddressZipPostalCode}}<br />\r\n{{MerchandiseReturn.PickupAddressStateProvince}} {{MerchandiseReturn.PickupAddressCountry}}<br />\r\n</p>",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nÚj árúvisszaviteli kérés érkezett. Az alábbiakban találhatók a részletek:<br />\r\nKérés ID: {{MerchandiseReturn.ReturnNumber}}<br />\r\nVásárlói megjegyzések: {{MerchandiseReturn.CustomerComment}}<br />\r\n<br />\r\nFeltüntetett cím:<br />\r\n{{MerchandiseReturn.PickupAddressFirstName}} {{MerchandiseReturn.PickupAddressLastName}}<br />\r\n{{MerchandiseReturn.PickupAddressAddress1}}<br />\r\n{{MerchandiseReturn.PickupAddressCity}} {{MerchandiseReturn.PickupAddressZipPostalCode}}<br />\r\n{{MerchandiseReturn.PickupAddressStateProvince}} {{MerchandiseReturn.PickupAddressCountry}}<br />\r\n</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "News.NewsComment",
-                Subject = "{{Store.Name}}. New news comment.",
+                Subject = "{{Store.Name}}. Új hír komment.",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nA new news comment has been created for news \"{{NewsComment.NewsTitle}}\".</p>",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nÚj hír komment érkezett a(z) \"{{NewsComment.NewsTitle}}\" hírhez.</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "NewsLetterSubscription.ActivationMessage",
-                Subject = "{{Store.Name}}. Subscription activation message.",
+                Subject = "{{Store.Name}}. Feliratkozás aktiválási üzenet.",
                 Body =
-                    "<p><a href=\"{{NewsLetterSubscription.ActivationUrl}}\">Click here to confirm your subscription to our list.</a></p><p>If you received this email by mistake, simply delete it.</p>",
+                    "<p><a href=\"{{NewsLetterSubscription.ActivationUrl}}\">Kattints ide a hírlevelünkre való feliratkozás megerősítéséhez.</a></p><p>Ha tévesen kaptad ezt az emailt, egyszerűen töröld.</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "NewsLetterSubscription.DeactivationMessage",
-                Subject = "{{Store.Name}}. Subscription deactivation message.",
+                Subject = "{{Store.Name}}. Feliratkozás deaktíválási üzenet.",
                 Body =
-                    "<p><a href=\"{{NewsLetterSubscription.DeactivationUrl}}\">Click here to unsubscribe from our newsletter.</a></p><p>If you received this email by mistake, simply delete it.</p>",
+                    "<p><a href=\"{{NewsLetterSubscription.DeactivationUrl}}\">Kattints ide a hírlevelünkről való leiratkozáshoz.</a></p><p>Ha tévesen kaptad ezt az emailt, egyszerűen töröld.</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "OrderCancelled.StoreOwnerNotification",
-                Subject = "{{Store.Name}}. Customer cancelled an order",
+                Subject = "{{Store.Name}}. Ügyfél törölte a rendelést",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\n<br />\r\nCustomer cancelled an order. Below is the summary of the order. <br />\r\n<br />\r\nOrder Number: {{Order.OrderNumber}}<br />\r\nOrder Details: <a target=\"_blank\" href=\"{{Order.OrderURLForCustomer}}\">{{Order.OrderURLForCustomer}}</a><br />\r\nDate Ordered: {{Order.CreatedOn}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nBilling Address<br />\r\n{{Order.BillingFirstName}} {{Order.BillingLastName}}<br />\r\n{{Order.BillingAddress1}}<br />\r\n{{Order.BillingCity}} {{Order.BillingZipPostalCode}}<br />\r\n{{Order.BillingStateProvince}} {{Order.BillingCountry}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nShipping Address<br />\r\n{{Order.ShippingFirstName}} {{Order.ShippingLastName}}<br />\r\n{{Order.ShippingAddress1}}<br />\r\n{{Order.ShippingCity}} {{Order.ShippingZipPostalCode}}<br />\r\n{{Order.ShippingStateProvince}} {{Order.ShippingCountry}}<br />\r\n<br />\r\nShipping Method: {{Order.ShippingMethod}}<br />\r\n<br />\r\n" +
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\n<br />\r\nÜgyfél törölte a rendelést. Az alábbiakban megtalálod a rendelés összegzését. <br />\r\n<br />\r\nRendelés száma: {{Order.OrderNumber}}<br />\r\nRendelés részletei: <a target=\"_blank\" href=\"{{Order.OrderURLForCustomer}}\">{{Order.OrderURLForCustomer}}</a><br />\r\nDátum: {{Order.CreatedOn}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nSzámlázási cím<br />\r\n{{Order.BillingFirstName}} {{Order.BillingLastName}}<br />\r\n{{Order.BillingAddress1}}<br />\r\n{{Order.BillingCity}} {{Order.BillingZipPostalCode}}<br />\r\n{{Order.BillingStateProvince}} {{Order.BillingCountry}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nSzállítási cím<br />\r\n{{Order.ShippingFirstName}} {{Order.ShippingLastName}}<br />\r\n{{Order.ShippingAddress1}}<br />\r\n{{Order.ShippingCity}} {{Order.ShippingZipPostalCode}}<br />\r\n{{Order.ShippingStateProvince}} {{Order.ShippingCountry}}<br />\r\n<br />\r\nSzállítási mód: {{Order.ShippingMethod}}<br />\r\n<br />\r\n" +
                     OrderProducts + "</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "OrderCancelled.CustomerNotification",
-                Subject = "{{Store.Name}}. Your order cancelled",
+                Subject = "{{Store.Name}}. A rendelésed törölve",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nHello {{Order.CustomerFullName}}, <br />\r\nYour order has been cancelled. Below is the summary of the order. <br />\r\n<br />\r\nOrder Number: {{Order.OrderNumber}}<br />\r\nOrder Details: <a target=\"_blank\" href=\"{{Order.OrderURLForCustomer}}\">{{Order.OrderURLForCustomer}}</a><br />\r\nDate Ordered: {{Order.CreatedOn}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nBilling Address<br />\r\n{{Order.BillingFirstName}} {{Order.BillingLastName}}<br />\r\n{{Order.BillingAddress1}}<br />\r\n{{Order.BillingCity}} {{Order.BillingZipPostalCode}}<br />\r\n{{Order.BillingStateProvince}} {{Order.BillingCountry}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nShipping Address<br />\r\n{{Order.ShippingFirstName}} {{Order.ShippingLastName}}<br />\r\n{{Order.ShippingAddress1}}<br />\r\n{{Order.ShippingCity}} {{Order.ShippingZipPostalCode}}<br />\r\n{{Order.ShippingStateProvince}} {{Order.ShippingCountry}}<br />\r\n<br />\r\nShipping Method: {{Order.ShippingMethod}}<br />\r\n<br />\r\n" +
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nHelló {{Order.CustomerFullName}}, <br />\r\nA rendelésed törölve lett. Az alábbiakban megtalálod a rendelés összegzését. <br />\r\n<br />\r\nRendelés száma: {{Order.OrderNumber}}<br />\r\nRendelés részletei: <a target=\"_blank\" href=\"{{Order.OrderURLForCustomer}}\">{{Order.OrderURLForCustomer}}</a><br />\r\nDátum: {{Order.CreatedOn}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nSzámlázási cím<br />\r\n{{Order.BillingFirstName}} {{Order.BillingLastName}}<br />\r\n{{Order.BillingAddress1}}<br />\r\n{{Order.BillingCity}} {{Order.BillingZipPostalCode}}<br />\r\n{{Order.BillingStateProvince}} {{Order.BillingCountry}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nSzállítási cím<br />\r\n{{Order.ShippingFirstName}} {{Order.ShippingLastName}}<br />\r\n{{Order.ShippingAddress1}}<br />\r\n{{Order.ShippingCity}} {{Order.ShippingZipPostalCode}}<br />\r\n{{Order.ShippingStateProvince}} {{Order.ShippingCountry}}<br />\r\n<br />\r\nSzállítási mód: {{Order.ShippingMethod}}<br />\r\n<br />\r\n" +
                     OrderProducts + "</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "OrderCancelled.VendorNotification",
-                Subject = "{{Store.Name}}. Order #{{Order.OrderNumber}} cancelled",
+                Subject = "{{Store.Name}}. Rendelés #{{Order.OrderNumber}} törölve",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br /><br />Order #{{Order.OrderNumber}} has been cancelled. <br /><br />Order Number: {{Order.OrderNumber}} <br />   Date Ordered: {{Order.CreatedOn}} <br /><br /> ",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br /><br />Rendelés #{{Order.OrderNumber}} törölve. <br /><br />Rendelés száma: {{Order.OrderNumber}} <br />   Dátum: {{Order.CreatedOn}} <br /><br /> ",
                 IsActive = false,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "OrderCompleted.CustomerNotification",
-                Subject = "{{Store.Name}}. Your order completed",
+                Subject = "{{Store.Name}}. A rendelésed teljesítve",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nHello {{Order.CustomerFullName}}, <br />\r\nYour order has been completed. Below is the summary of the order. <br />\r\n<br />\r\nOrder Number: {{Order.OrderNumber}}<br />\r\nOrder Details: <a target=\"_blank\" href=\"{{Order.OrderURLForCustomer}}\">{{Order.OrderURLForCustomer}}</a><br />\r\nDate Ordered: {{Order.CreatedOn}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nBilling Address<br />\r\n{{Order.BillingFirstName}} {{Order.BillingLastName}}<br />\r\n{{Order.BillingAddress1}}<br />\r\n{{Order.BillingCity}} {{Order.BillingZipPostalCode}}<br />\r\n{{Order.BillingStateProvince}} {{Order.BillingCountry}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nShipping Address<br />\r\n{{Order.ShippingFirstName}} {{Order.ShippingLastName}}<br />\r\n{{Order.ShippingAddress1}}<br />\r\n{{Order.ShippingCity}} {{Order.ShippingZipPostalCode}}<br />\r\n{{Order.ShippingStateProvince}} {{Order.ShippingCountry}}<br />\r\n<br />\r\nShipping Method: {{Order.ShippingMethod}}<br />\r\n<br />\r\n" +
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nHelló {{Order.CustomerFullName}}, <br />\r\nA rendelésed teljesítve lett. Az alábbiakban megtalálod a rendelés összegzését. <br />\r\n<br />\r\nRendelés száma: {{Order.OrderNumber}}<br />\r\nRendelés részletei: <a target=\"_blank\" href=\"{{Order.OrderURLForCustomer}}\">{{Order.OrderURLForCustomer}}</a><br />\r\nDátum: {{Order.CreatedOn}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nSzámlázási cím<br />\r\n{{Order.BillingFirstName}} {{Order.BillingLastName}}<br />\r\n{{Order.BillingAddress1}}<br />\r\n{{Order.BillingCity}} {{Order.BillingZipPostalCode}}<br />\r\n{{Order.BillingStateProvince}} {{Order.BillingCountry}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nSzállítási cím<br />\r\n{{Order.ShippingFirstName}} {{Order.ShippingLastName}}<br />\r\n{{Order.ShippingAddress1}}<br />\r\n{{Order.ShippingCity}} {{Order.ShippingZipPostalCode}}<br />\r\n{{Order.ShippingStateProvince}} {{Order.ShippingCountry}}<br />\r\n<br />\r\nSzállítási mód: {{Order.ShippingMethod}}<br />\r\n<br />\r\n" +
                     OrderProducts + "</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "ShipmentDelivered.CustomerNotification",
-                Subject = "Your order from {{Store.Name}} has been delivered.",
+                Subject = "A rendelésed a(z) {{Store.Name}}-tól megérkezett.",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\"> {{Store.Name}}</a> <br />\r\n <br />\r\n Hello {{Order.CustomerFullName}}, <br />\r\n Good news! You order has been delivered. <br />\r\n Order Number: {{Order.OrderNumber}}<br />\r\n Order Details: <a href=\"{{Order.OrderURLForCustomer}}\" target=\"_blank\">{{Order.OrderURLForCustomer}}</a><br />\r\n Date Ordered: {{Order.CreatedOn}}<br />\r\n <br />\r\n <br />\r\n <br />\r\n Billing Address<br />\r\n {{Order.BillingFirstName}} {{Order.BillingLastName}}<br />\r\n {{Order.BillingAddress1}}<br />\r\n {{Order.BillingCity}} {{Order.BillingZipPostalCode}}<br />\r\n {{Order.BillingStateProvince}} {{Order.BillingCountry}}<br />\r\n <br />\r\n <br />\r\n <br />\r\n Shipping Address<br />\r\n {{Order.ShippingFirstName}} {{Order.ShippingLastName}}<br />\r\n {{Order.ShippingAddress1}}<br />\r\n {{Order.ShippingCity}} {{Order.ShippingZipPostalCode}}<br />\r\n {{Order.ShippingStateProvince}} {{Order.ShippingCountry}}<br />\r\n <br />\r\n Shipping Method: {{Order.ShippingMethod}} <br />\r\n <br />\r\n Delivered Products: <br />\r\n <br />\r\n" +
+                    "<p><a href=\"{{Store.URL}}\"> {{Store.Name}}</a> <br />\r\n <br />\r\n Hello {{Order.CustomerFullName}}, <br />\r\n Jó hír! A rendelésed megérkezett. <br />\r\n Rendelés száma: {{Order.OrderNumber}}<br />\r\n Rendelés részletei: <a href=\"{{Order.OrderURLForCustomer}}\" target=\"_blank\">{{Order.OrderURLForCustomer}}</a><br />\r\n Dátum: {{Order.CreatedOn}}<br />\r\n <br />\r\n <br />\r\n <br />\r\nSzámlázási cím<br />\r\n {{Order.BillingFirstName}} {{Order.BillingLastName}}<br />\r\n {{Order.BillingAddress1}}<br />\r\n {{Order.BillingCity}} {{Order.BillingZipPostalCode}}<br />\r\n {{Order.BillingStateProvince}} {{Order.BillingCountry}}<br />\r\n <br />\r\n <br />\r\n <br />\r\nSzállítási cím<br />\r\n {{Order.ShippingFirstName}} {{Order.ShippingLastName}}<br />\r\n {{Order.ShippingAddress1}}<br />\r\n {{Order.ShippingCity}} {{Order.ShippingZipPostalCode}}<br />\r\n {{Order.ShippingStateProvince}} {{Order.ShippingCountry}}<br />\r\n <br />\r\nSzállítási mód: {{Order.ShippingMethod}} <br />\r\n <br />\r\n A szállított termékek: <br />\r\n <br />\r\n" +
                     ShipmentProducts + "</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "OrderPlaced.CustomerNotification",
-                Subject = "Order receipt from {{Store.Name}}.",
+                Subject = "Rendelési visszaigazolás a(z) {{Store.Name}}-tól.",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nHello {{Order.CustomerFullName}}, <br />\r\nThanks for buying from <a href=\"{{Store.URL}}\">{{Store.Name}}</a>. Below is the summary of the order. <br />\r\n<br />\r\nOrder Number: {{Order.OrderNumber}}<br />\r\nOrder Details: <a target=\"_blank\" href=\"{{Order.OrderURLForCustomer}}\">{{Order.OrderURLForCustomer}}</a><br />\r\nDate Ordered: {{Order.CreatedOn}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nBilling Address<br />\r\n{{Order.BillingFirstName}} {{Order.BillingLastName}}<br />\r\n{{Order.BillingAddress1}}<br />\r\n{{Order.BillingCity}} {{Order.BillingZipPostalCode}}<br />\r\n{{Order.BillingStateProvince}} {{Order.BillingCountry}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nShipping Address<br />\r\n{{Order.ShippingFirstName}} {{Order.ShippingLastName}}<br />\r\n{{Order.ShippingAddress1}}<br />\r\n{{Order.ShippingCity}} {{Order.ShippingZipPostalCode}}<br />\r\n{{Order.ShippingStateProvince}} {{Order.ShippingCountry}}<br />\r\n<br />\r\nShipping Method: {{Order.ShippingMethod}}<br />\r\n<br />\r\n" +
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nHelló {{Order.CustomerFullName}}, <br />\r\nKöszönjük, hogy a(z) <a href=\"{{Store.URL}}\">{{Store.Name}}</a> oldalról vásároltál. Az alábbiakban megtalálod a rendelés összegzését. <br />\r\n<br />\r\nRendelés száma: {{Order.OrderNumber}}<br />\r\nRendelés részletei: <a target=\"_blank\" href=\"{{Order.OrderURLForCustomer}}\">{{Order.OrderURLForCustomer}}</a><br />\r\nDátum: {{Order.CreatedOn}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nSzámlázási cím<br />\r\n{{Order.BillingFirstName}} {{Order.BillingLastName}}<br />\r\n{{Order.BillingAddress1}}<br />\r\n{{Order.BillingCity}} {{Order.BillingZipPostalCode}}<br />\r\n{{Order.BillingStateProvince}} {{Order.BillingCountry}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nSzállítási cím<br />\r\n{{Order.ShippingFirstName}} {{Order.ShippingLastName}}<br />\r\n{{Order.ShippingAddress1}}<br />\r\n{{Order.ShippingCity}} {{Order.ShippingZipPostalCode}}<br />\r\n{{Order.ShippingStateProvince}} {{Order.ShippingCountry}}<br />\r\n<br />\r\nSzállítási mód: {{Order.ShippingMethod}}<br />\r\n<br />\r\n" +
                     OrderProducts + "</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "OrderPlaced.StoreOwnerNotification",
-                Subject = "{{Store.Name}}. Purchase Receipt for Order #{{Order.OrderNumber}}",
+                Subject = "{{Store.Name}}. Vásárlási visszaigazolás rendelés #{{Order.OrderNumber}}",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\n{{Order.CustomerFullName}} ({{Order.CustomerEmail}}) has just placed an order from your store. Below is the summary of the order. <br />\r\n<br />\r\nOrder Number: {{Order.OrderNumber}}<br />\r\nDate Ordered: {{Order.CreatedOn}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nBilling Address<br />\r\n{{Order.BillingFirstName}} {{Order.BillingLastName}}<br />\r\n{{Order.BillingAddress1}}<br />\r\n{{Order.BillingCity}} {{Order.BillingZipPostalCode}}<br />\r\n{{Order.BillingStateProvince}} {{Order.BillingCountry}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nShipping Address<br />\r\n{{Order.ShippingFirstName}} {{Order.ShippingLastName}}<br />\r\n{{Order.ShippingAddress1}}<br />\r\n{{Order.ShippingCity}} {{Order.ShippingZipPostalCode}}<br />\r\n{{Order.ShippingStateProvince}} {{Order.ShippingCountry}}<br />\r\n<br />\r\nShipping Method: {{Order.ShippingMethod}}<br />\r\n<br />\r\n" +
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nÚj rendelés érkezett az üzletedbe. Az alábbiakban megtalálod a rendelés összegzését. <br />\r\n<br />\r\nRendelés száma: {{Order.OrderNumber}}<br />\r\nDátum: {{Order.CreatedOn}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nSzámlázási cím<br />\r\n{{Order.BillingFirstName}} {{Order.BillingLastName}}<br />\r\n{{Order.BillingAddress1}}<br />\r\n{{Order.BillingCity}} {{Order.BillingZipPostalCode}}<br />\r\n{{Order.BillingStateProvince}} {{Order.BillingCountry}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nSzállítási cím<br />\r\n{{Order.ShippingFirstName}} {{Order.ShippingLastName}}<br />\r\n{{Order.ShippingAddress1}}<br />\r\n{{Order.ShippingCity}} {{Order.ShippingZipPostalCode}}<br />\r\n{{Order.ShippingStateProvince}} {{Order.ShippingCountry}}<br />\r\n<br />\r\nSzállítási mód: {{Order.ShippingMethod}}<br />\r\n<br />\r\n" +
                     OrderProducts + "</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "ShipmentSent.CustomerNotification",
-                Subject = "Your order from {{Store.Name}} has been shipped.",
+                Subject = "A rendelésed a(z) {{Store.Name}}-tól úton van.",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\"> {{Store.Name}}</a> <br />\r\n<br />\r\nHello {{Order.CustomerFullName}}!, <br />\r\nGood news! You order has been shipped. <br />\r\nOrder Number: {{Order.OrderNumber}}<br />\r\nOrder Details: <a href=\"{{Order.OrderURLForCustomer}}\" target=\"_blank\">{{Order.OrderURLForCustomer}}</a><br />\r\nDate Ordered: {{Order.CreatedOn}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nBilling Address<br />\r\n{{Order.BillingFirstName}} {{Order.BillingLastName}}<br />\r\n{{Order.BillingAddress1}}<br />\r\n{{Order.BillingCity}} {{Order.BillingZipPostalCode}}<br />\r\n{{Order.BillingStateProvince}} {{Order.BillingCountry}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nShipping Address<br />\r\n{{Order.ShippingFirstName}} {{Order.ShippingLastName}}<br />\r\n{{Order.ShippingAddress1}}<br />\r\n{{Order.ShippingCity}} {{Order.ShippingZipPostalCode}}<br />\r\n{{Order.ShippingStateProvince}} {{Order.ShippingCountry}}<br />\r\n<br />\r\nShipping Method: {{Order.ShippingMethod}} <br />\r\n <br />\r\n Shipped Products: <br />\r\n <br />\r\n" +
+                    "<p><a href=\"{{Store.URL}}\"> {{Store.Name}}</a> <br />\r\n<br />\r\nHelló {{Order.CustomerFullName}}!, <br />\r\nJó hír! A rendelésed úton van. <br />\r\nRendelés száma: {{Order.OrderNumber}}<br />\r\nRendelés részletei: <a href=\"{{Order.OrderURLForCustomer}}\" target=\"_blank\">{{Order.OrderURLForCustomer}}</a><br />\r\nDátum: {{Order.CreatedOn}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nSzámlázási cím<br />\r\n{{Order.BillingFirstName}} {{Order.BillingLastName}}<br />\r\n{{Order.BillingAddress1}}<br />\r\n{{Order.BillingCity}} {{Order.BillingZipPostalCode}}<br />\r\n{{Order.BillingStateProvince}} {{Order.BillingCountry}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nSzállítási cím<br />\r\n{{Order.ShippingFirstName}} {{Order.ShippingLastName}}<br />\r\n{{Order.ShippingAddress1}}<br />\r\n{{Order.ShippingCity}} {{Order.ShippingZipPostalCode}}<br />\r\n{{Order.ShippingStateProvince}} {{Order.ShippingCountry}}<br />\r\n<br />\r\nSzállítási mód: {{Order.ShippingMethod}} <br />\r\n <br />\r\n A szállított termékek: <br />\r\n <br />\r\n" +
                     ShipmentProducts + "</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "Product.ProductReview",
-                Subject = "{{Store.Name}}. New product review.",
+                Subject = "{{Store.Name}}. Új termékértékelés.",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nA new product review has been written for product \"{{ProductReview.ProductName}}\".</p>",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nÚj termékértékelés érkezett a(z) \"{{ProductReview.ProductName}}\" termékhez.</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "QuantityBelow.StoreOwnerNotification",
-                Subject = "{{Store.Name}}. Quantity below notification. {{Product.Name}}",
+                Subject = "{{Store.Name}}. Alacsony készlet értesítés. {{Product.Name}}",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\n{{Product.Name}} (ID: {{Product.Id}}) low quantity. <br />\r\n<br />\r\nQuantity: {{Product.StockQuantity}}<br />\r\n</p>",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nAlacsony készlet a(z) {{Product.Name}} (ID: {{Product.Id}}) terméknél. <br />\r\n<br />\r\nKészlet: {{Product.StockQuantity}}<br />\r\n</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "QuantityBelow.AttributeCombination.StoreOwnerNotification",
-                Subject = "{{Store.Name}}. Quantity below notification. {{Product.Name}}",
+                Subject = "{{Store.Name}}. Alacsony készlet értesítés. {{Product.Name}}",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\n{{Product.Name}} (ID: {{Product.Id}}) low quantity. <br />\r\n{{AttributeCombination.Formatted}}<br />\r\nQuantity: {{AttributeCombination.StockQuantity}}<br />\r\n</p>",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nAlacsony készlet a(z) {{Product.Name}} (ID: {{Product.Id}}) terméknél. <br />\r\n{{AttributeCombination.Formatted}}<br />\r\nKészlet: {{AttributeCombination.StockQuantity}}<br />\r\n</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "MerchandiseReturnStatusChanged.CustomerNotification",
-                Subject = "{{Store.Name}}. Merchandise return status was changed.",
+                Subject = "{{Store.Name}}. Árucikk visszatérítési állapot megváltozott.",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nHello {{Customer.FullName}},<br />\r\nYour merchandise return #{{MerchandiseReturn.ReturnNumber}} status has been changed.</p>",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nHelló {{Customer.FullName}},<br />\r\nA(z) #{{MerchandiseReturn.ReturnNumber}} árucikk visszatérítési állapotát megváltoztatták.</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "Service.EmailAFriend",
-                Subject = "{{Store.Name}}. Referred Item",
+                Subject = "{{Store.Name}}. Ajánlott termék",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\"> {{Store.Name}}</a> <br />\r\n<br />\r\n{{EmailAFriend.Email}} was shopping on {{Store.Name}} and wanted to share the following item with you. <br />\r\n<br />\r\n<b><a target=\"_blank\" href=\"{{Product.ProductURLForCustomer}}\">{{Product.Name}}</a></b> <br />\r\n{{Product.ShortDescription}} <br />\r\n<br />\r\nFor more info click <a target=\"_blank\" href=\"{{Product.ProductURLForCustomer}}\">here</a> <br />\r\n<br />\r\n<br />\r\n{{EmailAFriend.PersonalMessage}}<br />\r\n<br />\r\n{{Store.Name}}</p>",
+                    "<p><a href=\"{{Store.URL}}\"> {{Store.Name}}</a> <br />\r\n<br />\r\n{{EmailAFriend.Email}} a(z) {{Store.Name}} oldalán böngészett, és meg akarta osztani veled a következő terméket. <br />\r\n<br />\r\n<b><a target=\"_blank\" href=\"{{Product.ProductURLForCustomer}}\">{{Product.Name}}</a></b> <br />\r\n{{Product.ShortDescription}} <br />\r\n<br />\r\nTovábbi információkért kattints <a target=\"_blank\" href=\"{{Product.ProductURLForCustomer}}\">ide</a> <br />\r\n<br />\r\n<br />\r\n{{EmailAFriend.PersonalMessage}}<br />\r\n<br />\r\n{{Store.Name}}</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "Service.AskQuestion",
-                Subject = "{{Store.Name}}. Question about a product",
+                Subject = "{{Store.Name}}. Kérdés egy termékről",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\"> {{Store.Name}}</a> <br />\r\n<br />\r\n{{AskQuestion.Email}} wanted to ask question about a product {{Product.Name}}. <br />\r\n<br />\r\n<b><a target=\"_blank\" href=\"{{Product.ProductURLForCustomer}}\">{{Product.Name}}</a></b> <br />\r\n{{Product.ShortDescription}} <br />\r\n{{AskQuestion.Message}}<br />\r\n {{AskQuestion.Email}} <br />\r\n {{AskQuestion.FullName}} <br />\r\n {{AskQuestion.Phone}} <br />\r\n{{Store.Name}}</p>",
+                    "<p><a href=\"{{Store.URL}}\"> {{Store.Name}}</a> <br />\r\n<br />\r\n{{AskQuestion.Email}} kérdezni szeretne egy termékről: {{Product.Name}}. <br />\r\n<br />\r\n<b><a target=\"_blank\" href=\"{{Product.ProductURLForCustomer}}\">{{Product.Name}}</a></b> <br />\r\n{{Product.ShortDescription}} <br />\r\n{{AskQuestion.Message}}<br />\r\n {{AskQuestion.Email}} <br />\r\n {{AskQuestion.FullName}} <br />\r\n {{AskQuestion.Phone}} <br />\r\n{{Store.Name}}</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "Service.ContactUs",
-                Subject = "{{Store.Name}}. Contact us",
+                Subject = "{{Store.Name}}. Kapcsolatfelvétel",
                 Body =
-                    "<p>From {{ContactUs.SenderName}} - {{ContactUs.SenderEmail}}<br /><br />{{ContactUs.Body}}<br />{{ContactUs.AttributeDescription}}</p><br />",
+                    "<p>Üzenet érkezett {{ContactUs.SenderName}}-től ({{ContactUs.SenderEmail}})<br /><br />{{ContactUs.Body}}<br />{{ContactUs.AttributeDescription}}</p><br />",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "Service.ContactVendor",
-                Subject = "{{Store.Name}}. Contact us",
+                Subject = "{{Store.Name}}. Kapcsolatfelvétel",
                 Body =
-                    "<p>From {{ContactUs.SenderName}} - {{ContactUs.SenderEmail}}<br /><br />{{ContactUs.Body}}</p><br />",
+                    "<p>Üzenet érkezett {{ContactUs.SenderName}}-től ({{ContactUs.SenderEmail}})<br /><br />{{ContactUs.Body}}</p><br />",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
@@ -472,39 +472,39 @@ public partial class InstallationService
                 Name = "Wishlist.EmailAFriend",
                 Subject = "{{Store.Name}}. Wishlist",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\"> {{Store.Name}}</a> <br />\r\n<br />\r\n{{EmailAFriend.Email}} was shopping on {{Store.Name}} and wanted to share a wishlist with you <br />\r\n<br />\r\n<br />\r\nFor more info click <a target=\"_blank\" href=\"{{Customer.WishlistURLForCustomer}}\">here</a> <br />\r\n<br />\r\n<br />\r\n{{EmailAFriend.PersonalMessage}}<br />\r\n<br />\r\n{{Store.Name}}</p>",
+                    "<p><a href=\"{{Store.URL}}\"> {{Store.Name}}</a> <br />\r\n<br />\r\n{{EmailAFriend.Email}} a(z) {{Store.Name}} oldalán böngészett, és egy kívánságlistát szeretett volna megosztani veled <br />\r\n<br />\r\n<br />\r\nTovábbi információkért kattints <a target=\"_blank\" href=\"{{Customer.WishlistURLForCustomer}}\">ide</a> <br />\r\n<br />\r\n<br />\r\n{{EmailAFriend.PersonalMessage}}<br />\r\n<br />\r\n{{Store.Name}}</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "Customer.NewOrderNote",
-                Subject = "{{Store.Name}}. New order note has been added",
+                Subject = "{{Store.Name}}. Új rendelési megjegyzés érkezett",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nHello {{Customer.FullName}}, <br />\r\nNew order note has been added to your account:<br />\r\n\"{{Order.NewNoteText}}\".<br />\r\n<a target=\"_blank\" href=\"{{Order.OrderURLForCustomer}}\">{{Order.OrderURLForCustomer}}</a></p>",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nHelló {{Customer.FullName}}, <br />\r\nÚj rendelési megjegyzés érkezett a fiókodhoz:<br />\r\n\"{{Order.NewNoteText}}\".<br />\r\n<a target=\"_blank\" href=\"{{Order.OrderURLForCustomer}}\">{{Order.OrderURLForCustomer}}</a></p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "Customer.NewCustomerNote",
-                Subject = "New customer note has been added",
+                Subject = "Új vásárlói megjegyzés érkezett",
                 Body =
-                    "<p><br />\r\nHello {{Customer.FullName}}, <br />\r\nNew customer note has been added to your account:<br />\r\n\"{{Customer.NewTitleText}}\".<br />\r\n</p>",
+                    "<p><br />\r\nHelló {{Customer.FullName}}, <br />\r\nÚj vásárlói megjegyzés érkezett a fiókodhoz:<br />\r\n\"{{Customer.NewTitleText}}\".<br />\r\n</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "Customer.NewMerchandiseReturnNote",
-                Subject = "{{Store.Name}}. New merchandise return note has been added",
+                Subject = "{{Store.Name}}. Új árúvisszaviteli megjegyzés érkezett",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nHello {{Customer.FullName}},<br />\r\nYour merchandise return #{{MerchandiseReturn.ReturnNumber}} has a new note.</p>",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nHelló {{Customer.FullName}},<br />\r\nA(z) #{{MerchandiseReturn.ReturnNumber}} árúvisszaviteli kérelmedhez új megjegyzés érkezett.</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "OrderPlaced.VendorNotification",
-                Subject = "{{Store.Name}}. Order placed",
+                Subject = "{{Store.Name}}. Rendelés érkezett",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\n{{Customer.FullName}} ({{Customer.Email}}) has just placed an order. <br />\r\n<br />\r\nOrder Number: {{Order.OrderNumber}}<br />\r\nDate Ordered: {{Order.CreatedOn}}<br />\r\n<br />\r\n" +
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nÚj rendelés érkezett. Az alábbiakban megtalálod a rendelés összegzését. <br />\r\n<br />\r\nRendelés száma: {{Order.OrderNumber}}<br />\r\nDátum: {{Order.CreatedOn}}<br />\r\n<br />\r\n" +
                     OrderVendorProducts + "</p>",
                 //this template is disabled by default
                 IsActive = false,
@@ -512,18 +512,18 @@ public partial class InstallationService
             },
             new() {
                 Name = "OrderPaid.StoreOwnerNotification",
-                Subject = "{{Store.Name}}. Order #{{Order.OrderNumber}} paid",
+                Subject = "{{Store.Name}}. Rendelés #{{Order.OrderNumber}} kifizetve",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nOrder #{{Order.OrderNumber}} has been just paid<br />\r\nDate Ordered: {{Order.CreatedOn}}</p>",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nRendelés #{{Order.OrderNumber}} éppen most lett kifizetve<br />\r\nDátum: {{Order.CreatedOn}}</p>",
                 //this template is disabled by default
                 IsActive = false,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "OrderPaid.CustomerNotification",
-                Subject = "{{Store.Name}}. Order #{{Order.OrderNumber}} paid",
+                Subject = "{{Store.Name}}. Rendelés #{{Order.OrderNumber}} kifizetve",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nHello {{Order.CustomerFullName}}, <br />\r\nThanks for buying from <a href=\"{{Store.URL}}\">{{Store.Name}}</a>. Order #{{Order.OrderNumber}} has been just paid. Below is the summary of the order. <br />\r\n<br />\r\nOrder Number: {{Order.OrderNumber}}<br />\r\nOrder Details: <a href=\"{{Order.OrderURLForCustomer}}\" target=\"_blank\">{{Order.OrderURLForCustomer}}</a><br />\r\nDate Ordered: {{Order.CreatedOn}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nBilling Address<br />\r\n{{Order.BillingFirstName}} {{Order.BillingLastName}}<br />\r\n{{Order.BillingAddress1}}<br />\r\n{{Order.BillingCity}} {{Order.BillingZipPostalCode}}<br />\r\n{{Order.BillingStateProvince}} {{Order.BillingCountry}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nShipping Address<br />\r\n{{Order.ShippingFirstName}} {{Order.ShippingLastName}}<br />\r\n{{Order.ShippingAddress1}}<br />\r\n{{Order.ShippingCity}} {{Order.ShippingZipPostalCode}}<br />\r\n{{Order.ShippingStateProvince}} {{Order.ShippingCountry}}<br />\r\n<br />\r\nShipping Method: {{Order.ShippingMethod}}<br />\r\n<br />\r\n" +
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nHelló {{Order.CustomerFullName}}, <br />\r\nKöszönjük, hogy a(z) <a href=\"{{Store.URL}}\">{{Store.Name}}</a> oldalról vásároltál. A(z) #{{Order.OrderNumber}} rendelésed éppen most lett kifizetve. Az alábbiakban megtalálod a rendelés összegzését. <br />\r\n<br />\r\nRendelés száma: {{Order.OrderNumber}}<br />\r\nRendelés részletei: <a href=\"{{Order.OrderURLForCustomer}}\" target=\"_blank\">{{Order.OrderURLForCustomer}}</a><br />\r\nDátum: {{Order.CreatedOn}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nSzámlázási cím<br />\r\n{{Order.BillingFirstName}} {{Order.BillingLastName}}<br />\r\n{{Order.BillingAddress1}}<br />\r\n{{Order.BillingCity}} {{Order.BillingZipPostalCode}}<br />\r\n{{Order.BillingStateProvince}} {{Order.BillingCountry}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nSzállítási cím<br />\r\n{{Order.ShippingFirstName}} {{Order.ShippingLastName}}<br />\r\n{{Order.ShippingAddress1}}<br />\r\n{{Order.ShippingCity}} {{Order.ShippingZipPostalCode}}<br />\r\n{{Order.ShippingStateProvince}} {{Order.ShippingCountry}}<br />\r\n<br />\r\nSzállítási mód: {{Order.ShippingMethod}}<br />\r\n<br />\r\n" +
                     OrderProducts + "</p>",
                 //this template is disabled by default
                 IsActive = false,
@@ -531,9 +531,9 @@ public partial class InstallationService
             },
             new() {
                 Name = "OrderPaid.VendorNotification",
-                Subject = "{{Store.Name}}. Order #{{Order.OrderNumber}} paid",
+                Subject = "{{Store.Name}}. Rendelés #{{Order.OrderNumber}} kifizetve",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nOrder #{{Order.OrderNumber}} has been just paid. <br />\r\n<br />\r\nOrder Number: {{Order.OrderNumber}}<br />\r\nDate Ordered: {{Order.CreatedOn}}<br />\r\n<br />\r\n" +
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nRendelés #{{Order.OrderNumber}} éppen most lett kifizetve. <br />\r\n<br />\r\nRendelés száma: {{Order.OrderNumber}}<br />\r\nDátum: {{Order.CreatedOn}}<br />\r\n<br />\r\n" +
                     OrderVendorProducts + "</p>",
                 //this template is disabled by default
                 IsActive = false,
@@ -541,9 +541,9 @@ public partial class InstallationService
             },
             new() {
                 Name = "OrderRefunded.CustomerNotification",
-                Subject = "{{Store.Name}}. Order #{{Order.OrderNumber}} refunded",
+                Subject = "{{Store.Name}}. Rendelés #{{Order.OrderNumber}} visszatérítve",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nHello {{Order.CustomerFullName}}, <br />\r\nThanks for buying from <a href=\"{{Store.URL}}\">{{Store.Name}}</a>. Order #{{Order.OrderNumber}} has been has been refunded. Please allow 7-14 days for the refund to be reflected in your account.<br />\r\n<br />\r\nAmount refunded: {{Order.AmountRefunded}}<br />\r\n<br />\r\nBelow is the summary of the order. <br />\r\n<br />\r\nOrder Number: {{Order.OrderNumber}}<br />\r\nOrder Details: <a href=\"{{Order.OrderURLForCustomer}}\" target=\"_blank\">{{Order.OrderURLForCustomer}}</a><br />\r\nDate Ordered: {{Order.CreatedOn}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nBilling Address<br />\r\n{{Order.BillingFirstName}} {{Order.BillingLastName}}<br />\r\n{{Order.BillingAddress1}}<br />\r\n{{Order.BillingCity}} {{Order.BillingZipPostalCode}}<br />\r\n{{Order.BillingStateProvince}} {{Order.BillingCountry}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nShipping Address<br />\r\n{{Order.ShippingFirstName}} {{Order.ShippingLastName}}<br />\r\n{{Order.ShippingAddress1}}<br />\r\n{{Order.ShippingCity}} {{Order.ShippingZipPostalCode}}<br />\r\n{{Order.ShippingStateProvince}} {{Order.ShippingCountry}}<br />\r\n<br />\r\nShipping Method: {{Order.ShippingMethod}}<br />\r\n<br />\r\n" +
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nHelló {{Order.CustomerFullName}}, <br />\r\nKöszönjük, hogy a(z) <a href=\"{{Store.URL}}\">{{Store.Name}}</a> oldalról vásároltál. A(z) #{{Order.OrderNumber}} rendelésed visszatérítésre került. Kérjük, tartsd szem előtt, hogy a visszatérítés 7-14 napon belül jelenik meg a számládon.<br />\r\n<br />\r\nVisszatérített összeg: {{Order.AmountRefunded}}<br />\r\n<br />\r\nAz alábbiakban megtalálod a rendelés összegzését. <br />\r\n<br />\r\nRendelés száma: {{Order.OrderNumber}}<br />\r\nRendelés részletei: <a href=\"{{Order.OrderURLForCustomer}}\" target=\"_blank\">{{Order.OrderURLForCustomer}}</a><br />\r\nDátum: {{Order.CreatedOn}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nSzámlázási cím<br />\r\n{{Order.BillingFirstName}} {{Order.BillingLastName}}<br />\r\n{{Order.BillingAddress1}}<br />\r\n{{Order.BillingCity}} {{Order.BillingZipPostalCode}}<br />\r\n{{Order.BillingStateProvince}} {{Order.BillingCountry}}<br />\r\n<br />\r\n<br />\r\n<br />\r\nSzállítási cím<br />\r\n{{Order.ShippingFirstName}} {{Order.ShippingLastName}}<br />\r\n{{Order.ShippingAddress1}}<br />\r\n{{Order.ShippingCity}} {{Order.ShippingZipPostalCode}}<br />\r\n{{Order.ShippingStateProvince}} {{Order.ShippingCountry}}<br />\r\n<br />\r\nSzállítási mód: {{Order.ShippingMethod}}<br />\r\n<br />\r\n" +
                     OrderProducts + "</p>",
                 //this template is disabled by default
                 IsActive = false,
@@ -551,34 +551,34 @@ public partial class InstallationService
             },
             new() {
                 Name = "OrderRefunded.StoreOwnerNotification",
-                Subject = "{{Store.Name}}. Order #{{Order.OrderNumber}} refunded",
+                Subject = "{{Store.Name}}. Rendelés #{{Order.OrderNumber}} visszatérítve",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nOrder #{{Order.OrderNumber}} has been just refunded<br />\r\n<br />\r\nAmount refunded: {{Order.AmountRefunded}}<br />\r\n<br />\r\nDate Ordered: {{Order.CreatedOn}}</p>",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nRendelés #{{Order.OrderNumber}} éppen most lett visszatérítve<br />\r\n<br />\r\nVisszatérített összeg: {{Order.AmountRefunded}}<br />\r\n<br />\r\nDátum: {{Order.CreatedOn}}</p>",
                 //this template is disabled by default
                 IsActive = false,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "VendorAccountApply.StoreOwnerNotification",
-                Subject = "{{Store.Name}}. New vendor account submitted.",
+                Subject = "{{Store.Name}}. Új vendor fiók kérelme.",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\n{{Customer.FullName}} ({{Customer.Email}}) has just submitted for a vendor account. Details are below:<br />\r\nVendor name: {{Vendor.Name}}<br />\r\nVendor email: {{Vendor.Email}}<br />\r\n<br />\r\nYou can activate it in admin area.</p>",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nÚj vendor fiók kérelmet nyújtottak be. Az alábbiakban találhatók a részletek:<br />\r\nVendor név: {{Vendor.Name}}<br />\r\nVendor email: {{Vendor.Email}}<br />\r\n<br />\r\nAktiválhatod az admin felületen.</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "Vendor.VendorReview",
-                Subject = "{{Store.Name}}. New vendor review.",
+                Subject = "{{Store.Name}}. Új vendor értékelés.",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nA new vendor review has been written.</p>",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\nÚj vendor értékelés érkezett.</p>",
                 IsActive = true,
                 EmailAccountId = eaGeneral.Id
             },
             new() {
                 Name = "VendorInformationChange.StoreOwnerNotification",
-                Subject = "{{Store.Name}}. Vendor {{Vendor.Name}} changed provided information",
+                Subject = "{{Store.Name}}. Vendor {{Vendor.Name}} módosította az adatokat",
                 Body =
-                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\n{{Vendor.Name}} changed provided information.</p>",
+                    "<p><a href=\"{{Store.URL}}\">{{Store.Name}}</a> <br />\r\n<br />\r\n{{Vendor.Name}} módosította az általad megadott adatokat.</p>",
                 IsActive = false,
                 EmailAccountId = eaGeneral.Id
             }

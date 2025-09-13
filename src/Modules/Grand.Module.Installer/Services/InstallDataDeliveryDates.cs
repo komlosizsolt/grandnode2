@@ -8,15 +8,15 @@ public partial class InstallationService
     {
         var deliveryDates = new List<DeliveryDate> {
             new() {
-                Name = "1-2 days",
+                Name = "1-2 nap",
                 DisplayOrder = 1
             },
             new() {
-                Name = "3-5 days",
+                Name = "3-5 nap",
                 DisplayOrder = 5
             },
             new() {
-                Name = "1 week",
+                Name = "1 hét",
                 DisplayOrder = 10
             }
         };

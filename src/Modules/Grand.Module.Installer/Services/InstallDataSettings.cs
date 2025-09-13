@@ -240,7 +240,7 @@ public partial class InstallationService
         });
 
         await _settingRepository.SaveSetting(new LanguageSettings {
-            DefaultAdminLanguageId = _languageRepository.Table.Single(l => l.Name == "English").Id,
+            DefaultAdminLanguageId = _languageRepository.Table.Single(l => l.Name == "Magyar").Id,
             AutomaticallyDetectLanguage = false,
             IgnoreRtlPropertyForAdminArea = false
         });
@@ -322,11 +322,11 @@ public partial class InstallationService
             DefaultStoreTheme = "Default",
             AllowCustomerToSelectTheme = false,
             DisplayCookieInformation = false,
-            FacebookLink = "https://www.facebook.com/grandnodecom",
-            TwitterLink = "https://twitter.com/grandnode",
-            YoutubeLink = "http://www.youtube.com/user/grandnode",
-            InstagramLink = "https://www.instagram.com/grandnode/",
-            LinkedInLink = "https://www.linkedin.com/company/grandnode.com/",
+            FacebookLink = "https://www.facebook.com",
+            TwitterLink = "https://twitter.com",
+            YoutubeLink = "http://www.youtube.com",
+            InstagramLink = "https://www.instagram.com",
+            LinkedInLink = "https://www.linkedin.com/",
             PinterestLink = "",
             VoiceNavigation = false
         });
@@ -344,15 +344,15 @@ public partial class InstallationService
         });
 
         await _settingRepository.SaveSetting(new CurrencySettings {
-            PrimaryStoreCurrencyId = _currencyRepository.Table.Single(c => c.CurrencyCode == "USD").Id,
-            PrimaryExchangeRateCurrencyId = _currencyRepository.Table.Single(c => c.CurrencyCode == "USD").Id,
+            PrimaryStoreCurrencyId = _currencyRepository.Table.Single(c => c.CurrencyCode == "HUF").Id,
+            PrimaryExchangeRateCurrencyId = _currencyRepository.Table.Single(c => c.CurrencyCode == "HUF").Id,
             ActiveExchangeRateProviderSystemName = "CurrencyExchange.MoneyConverter",
             AutoUpdateEnabled = false
         });
 
         await _settingRepository.SaveSetting(new MeasureSettings {
-            BaseDimensionId = _measureDimensionRepository.Table.Single(m => m.SystemKeyword == "centimetres").Id,
-            BaseWeightId = _measureWeightRepository.Table.Single(m => m.SystemKeyword == "lb").Id
+            BaseDimensionId = _measureDimensionRepository.Table.Single(m => m.SystemKeyword == "centimeter").Id,
+            BaseWeightId = _measureWeightRepository.Table.Single(m => m.SystemKeyword == "kilogramm").Id
         });
 
         await _settingRepository.SaveSetting(new ShoppingCartSettings {

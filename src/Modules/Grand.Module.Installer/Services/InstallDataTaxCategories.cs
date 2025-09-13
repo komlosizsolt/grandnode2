@@ -8,24 +8,20 @@ public partial class InstallationService
     {
         var taxCategories = new List<TaxCategory> {
             new() {
-                Name = "Lego",
+                Name = "Normál 27%",
                 DisplayOrder = 1
             },
             new() {
-                Name = "Electronics & Software",
-                DisplayOrder = 5
+                Name = "Kedvezményes 18%",
+                DisplayOrder = 2
             },
             new() {
-                Name = "Downloadable Products",
-                DisplayOrder = 10
+                Name = "Kedvezményes 5%",
+                DisplayOrder = 3
             },
             new() {
-                Name = "Balls",
-                DisplayOrder = 15
-            },
-            new() {
-                Name = "Apparel",
-                DisplayOrder = 20
+                Name = "Zero / EU B2B / export",
+                DisplayOrder = 4
             }
         };
         taxCategories.ForEach(x => _taxCategoryRepository.Insert(x));

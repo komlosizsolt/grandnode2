@@ -19,8 +19,8 @@ public partial class InstallationService
                 IsPasswordProtected = false,
                 IncludeInFooterRow1 = true,
                 DisplayOrder = 20,
-                Title = "About us",
-                Body = "<p>Put your &quot;About Us&quot; information here. You can edit this in the admin site.</p>",
+                Title = "Rólunk",
+                Body = "<p>Itt adhatja meg a 'Rólunk' információkat. Ezt szerkesztheti az admin felületen.</p>",
                 PageLayoutId = defaultPageLayout.Id,
                 Published = true
             },
@@ -30,8 +30,7 @@ public partial class InstallationService
                 IsPasswordProtected = false,
                 DisplayOrder = 1,
                 Title = "",
-                Body =
-                    "<p><strong>Register and save time!</strong><br />Register with us for future convenience:</p><ul><li>Fast and easy check out</li><li>Easy access to your order history and status</li></ul>",
+                Body = "<p><strong>Regisztráljon és spóroljon időt!</strong><br />Regisztráljon nálunk a jövőbeni kényelem érdekében:</p><ul><li>Gyors és egyszerű fizetés</li><li>Könnyű hozzáférés a rendelési előzményekhez és státuszhoz</li></ul>",
                 PageLayoutId = defaultPageLayout.Id,
                 Published = true
             },
@@ -41,8 +40,8 @@ public partial class InstallationService
                 IsPasswordProtected = false,
                 IncludeInFooterRow1 = true,
                 DisplayOrder = 15,
-                Title = "Conditions of Use",
-                Body = "<p>Put your conditions of use information here. You can edit this in the admin site.</p>",
+                Title = "Felhasználási feltételek",
+                Body = "<p>Itt adhatja meg a felhasználási feltételeket. Ezt szerkesztheti az admin felületen.</p>",
                 PageLayoutId = defaultPageLayout.Id,
                 Published = true
             },
@@ -52,7 +51,7 @@ public partial class InstallationService
                 IsPasswordProtected = false,
                 DisplayOrder = 1,
                 Title = "",
-                Body = "<p>Put your contact information here. You can edit this in the admin site.</p>",
+                Body = "<p>Itt adhatja meg az elérhetőségi információkat. Ezt szerkesztheti az admin felületen.</p>",
                 PageLayoutId = defaultPageLayout.Id,
                 Published = true
             },
@@ -61,9 +60,8 @@ public partial class InstallationService
                 IncludeInSitemap = false,
                 IsPasswordProtected = false,
                 DisplayOrder = 1,
-                Title = "Welcome to our store",
-                Body =
-                    "<p>Online shopping is the process consumers go through to purchase products or services over the Internet. You can edit this in the admin site.</p><p>If you have questions, see the <a href=\"https://grandnode.com/\">Documentation</a>, or post in the <a href=\"http://www.grandnode.com/boards/\">Forums</a> at <a href=\"http://www.grandnode.com\">grandnode.com</a></p>",
+                Title = "Üdvözöljük áruházunkban",
+                Body = "<p>Az online vásárlás az a folyamat, amely során a fogyasztók termékeket vagy szolgáltatásokat vásárolnak az interneten keresztül. Ezt szerkesztheti az admin felületen.</p><p>Ha kérdése van, nézze meg a <a href=\"https://grandnode.com/\">dokumentációt</a>, vagy írjon a <a href=\"http://www.grandnode.com/boards/\">fórumon</a> a <a href=\"http://www.grandnode.com\">grandnode.com</a> oldalon.</p>",
                 PageLayoutId = defaultPageLayout.Id,
                 Published = true
             },
@@ -72,8 +70,8 @@ public partial class InstallationService
                 IncludeInSitemap = false,
                 IsPasswordProtected = false,
                 DisplayOrder = 1,
-                Title = "About login / registration",
-                Body = "<p>Put your login / registration information here. You can edit this in the admin site.</p>",
+                Title = "Bejelentkezés / regisztráció információk",
+                Body = "<p>Itt adhatja meg a bejelentkezés / regisztráció információkat. Ezt szerkesztheti az admin felületen.</p>",
                 PageLayoutId = defaultPageLayout.Id,
                 Published = true
             },
@@ -83,8 +81,8 @@ public partial class InstallationService
                 IsPasswordProtected = false,
                 IncludeInFooterRow1 = true,
                 DisplayOrder = 10,
-                Title = "Privacy notice",
-                Body = "<p>Put your privacy policy information here. You can edit this in the admin site.</p>",
+                Title = "Adatvédelmi tájékoztató",
+                Body = "<p>Itt adhatja meg az adatvédelmi tájékoztató információkat. Ezt szerkesztheti az admin felületen.</p>",
                 PageLayoutId = defaultPageLayout.Id,
                 Published = true
             },
@@ -94,7 +92,7 @@ public partial class InstallationService
                 IsPasswordProtected = false,
                 DisplayOrder = 1,
                 Title = "",
-                Body = "<p><strong>Access to the page is denied .</strong></p>",
+                Body = "<p><strong>A hozzáférés megtagadva ehhez az oldalhoz.</strong></p>",
                 PageLayoutId = defaultPageLayout.Id,
                 Published = true
             },
@@ -104,8 +102,7 @@ public partial class InstallationService
                 IsPasswordProtected = false,
                 DisplayOrder = 1,
                 Title = "",
-                Body =
-                    "<p><strong>The page you requested was not found, and we have a fine guess why.</strong></p><ul><li>If you typed the URL directly, please make sure the spelling is correct.</li><li>The page longer exists. In this case, we profusely apologize for the inconvenience and for any damage this may cause.</li></ul>",
+                Body = "<p><strong>A kért oldal nem található, és van egy jó tippünk, miért.</strong></p><ul><li>Ha közvetlenül írta be az URL-t, ellenőrizze, hogy helyes-e a helyesírás.</li><li>Az oldal már nem létezik. Ebben az esetben elnézést kérünk a kellemetlenségért és az esetleges károkért.</li></ul>",
                 PageLayoutId = defaultPageLayout.Id,
                 Published = true
             },
@@ -115,8 +112,8 @@ public partial class InstallationService
                 IsPasswordProtected = false,
                 IncludeInFooterRow1 = true,
                 DisplayOrder = 5,
-                Title = "Shipping & returns",
-                Body = "<p>Put your shipping &amp; returns information here. You can edit this in the admin site.</p>",
+                Title = "Szállítás és visszaküldés",
+                Body = "<p>Itt adhatja meg a szállítási és visszaküldési információkat. Ezt szerkesztheti az admin felületen.</p>",
                 PageLayoutId = defaultPageLayout.Id,
                 Published = true
             },
@@ -126,8 +123,7 @@ public partial class InstallationService
                 IsPasswordProtected = false,
                 DisplayOrder = 1,
                 Title = "",
-                Body =
-                    "<p>Provide information about the application process for creating a seller (vendor) account. You can edit this in the admin panel.</p>",
+                Body = "<p>Adja meg az eladó (vendor) fiók létrehozásának jelentkezési folyamatát. Ezt szerkesztheti az admin felületen.</p>",
                 PageLayoutId = defaultPageLayout.Id,
                 Published = true
             },
@@ -137,7 +133,7 @@ public partial class InstallationService
                 IsPasswordProtected = false,
                 DisplayOrder = 1,
                 Title = "",
-                Body = "<p>Put your terms of service information here. You can edit this in the admin site.</p>",
+                Body = "<p>Itt adhatja meg a szolgáltatási feltételeket. Ezt szerkesztheti az admin felületen.</p>",
                 PageLayoutId = defaultPageLayout.Id,
                 Published = true
             },
@@ -147,7 +143,7 @@ public partial class InstallationService
                 IsPasswordProtected = false,
                 DisplayOrder = 1,
                 Title = "",
-                Body = "<p>Knowledgebase homepage. You can edit this in the admin site.</p>",
+                Body = "<p>Tudásbázis kezdőlapja. Ezt szerkesztheti az admin felületen.</p>",
                 PageLayoutId = defaultPageLayout.Id,
                 Published = true
             },
@@ -156,9 +152,8 @@ public partial class InstallationService
                 IncludeInSitemap = false,
                 IsPasswordProtected = false,
                 DisplayOrder = 1,
-                Title = "Welcome to our Vendor Management Hub!",
-                Body =
-                    "<p>Manage your product catalog, oversee customer orders, and streamline your shipping processes. Your vendor dashboard is the command center for your success. Stay organized, serve your customers efficiently, and watch your business thrive.</p>",
+                Title = "Üdvözöljük a Partnerkezelő Központban!",
+                Body = "<p>Kezelje termékkatalógusát, felügyelje a vásárlói rendeléseket, és egyszerűsítse szállítási folyamatait. A partner irányítópult az Ön sikereinek központja. Maradjon szervezett, szolgálja ki hatékonyan ügyfeleit, és figyelje, ahogy vállalkozása virágzik.</p>",
                 PageLayoutId = defaultPageLayout.Id,
                 Published = true
             }
